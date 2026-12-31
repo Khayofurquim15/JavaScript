@@ -12,18 +12,16 @@ Curso de Javascript do CursoemVideo
 - Variaveis
 - Let e Const
 - Condicionais
-- If e else
+- If e Else
 - Switch e Case
 - Comparativos
 - ===
-- >=
+- =>
 - <=
 - ||
 - &&
 - !
 - ?
-- %
-- *
 - toLocaleString
 - Loops
 - While
